@@ -1,0 +1,72 @@
+:root {
+  color-scheme: dark;
+
+  /* Canvas & Surface Hierarchy */
+  --bg-canvas: #06070a;
+  --bg-elevated-1: #0c0e14;
+  --bg-elevated-2: #12151f;
+  --bg-elevated-3: #181c29;
+  --bg-glass: rgba(16, 19, 28, 0.68);
+  --bg-glass-strong: rgba(20, 24, 36, 0.84);
+  --bg-glass-subtle: rgba(255, 255, 255, 0.03);
+  --bg-glass-hover: rgba(255, 255, 255, 0.06);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-default: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --border-accent: rgba(10, 132, 255, 0.42);
+
+  /* Text Hierarchy */
+  --text-primary: #f5f7fa;
+  --text-secondary: #a1a8b8;
+  --text-tertiary: #6d7588;
+  --text-muted: #505768;
+
+  /* Apple-Inspired Accent System */
+  --accent-blue: #0a84ff;
+  --accent-blue-soft: rgba(10, 132, 255, 0.15);
+  --accent-indigo: #5e5ce6;
+  --accent-purple: #bf5af2;
+  --accent-purple-soft: rgba(191, 90, 242, 0.14);
+  --accent-emerald: #30d158;
+  --accent-emerald-soft: rgba(48, 209, 88, 0.14);
+  --accent-amber: #ff9f0a;
+  --accent-amber-soft: rgba(255, 159, 10, 0.14);
+  --accent-red: #ff453a;
+  --accent-red-soft: rgba(255, 69, 58, 0.14);
+  --accent-cyan: #64d2ff;
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(135deg, #0a84ff 0%, #5e5ce6 55%, #bf5af2 100%);
+  --gradient-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.045) 0%, rgba(255, 255, 255, 0.01) 100%);
+  --gradient-glow: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), rgba(10, 132, 255, 0.08), transparent 60%);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-lg: 0 20px 55px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --shadow-glow-blue: 0 0 28px rgba(10, 132, 255, 0.25);
+
+  /* Motion */
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 260ms;
+  --duration-slow: 420ms;
+
+  /* Layout */
+  --sidebar-width: 268px;
+  --topbar-height: 64px;
+}

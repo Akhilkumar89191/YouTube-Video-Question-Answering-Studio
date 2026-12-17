@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# TypeScript incremental cache
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+*.local
